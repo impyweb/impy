@@ -997,13 +997,6 @@ footer {
   background-color: #414958;
 }
 
-/* Ocultar en móviles y tabletas */
-
-@media (max-width: 1024px) {
-  .documento-desktop {
-    display: none;
-  }
-}
 
 
 /* ==============================
